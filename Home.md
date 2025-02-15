@@ -1,3 +1,5 @@
+## When i got married in 2017, 1 bitcoin was 84k. Now in 2025, its worth 84L. I had the money then to buy 1 bitcoin. It would have been worth a apartment this year!!!
+
 Welcome to the bootcamp-2025 wiki!
 ### News I am reading
 
